@@ -1,0 +1,27 @@
+{
+  "base_dir": "C:\\Sarzs_Logs\\request_type",
+  "lock_file": "C:\\Sarzs_Logs\\request_type\\logs\\helper.lock",
+  "lock_stale_seconds": 3600,
+  "poll_interval": 5,
+  "queue_threshold": 500,
+  "processing_max": 500,
+  "batch_size": 50,
+  "max_retries": 2,
+  "stale_hours": 24,
+  "http_timeout": 10,
+  "max_day_temp": 7,
+  "types": {
+    "speed": {
+      "bulk_url": "http://127.0.0.1:8080/api/gyif/speed"
+    },
+    "start": {
+      "bulk_url": "http://127.0.0.1:8080/api/gyif/start"
+    },
+    "stop": {
+      "bulk_url": "http://127.0.0.1:8080/api/gyif/stop"
+    },
+    "fstop": {
+      "bulk_url": "http://127.0.0.1:8080/api/gyif/fstop"
+    }
+  }
+}
